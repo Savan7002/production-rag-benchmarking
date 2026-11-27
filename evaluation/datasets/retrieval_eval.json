@@ -1,0 +1,58 @@
+[
+  {
+    "id": "q1",
+    "question": "How should restored purchases be handled?",
+    "relevant_chunk_ids": [
+      "flutter-chunk-2-real-id"
+    ]
+  },
+  {
+    "id": "q2",
+    "question": "What kinds of products can the Flutter plugin sell?",
+    "relevant_chunk_ids": [
+      "flutter-chunk-1-real-id"
+    ]
+  },
+  {
+    "id": "q3",
+    "question": "Which Flutter plugin provides in-app purchase support?",
+    "relevant_chunk_ids": [
+      "flutter-chunk-0-real-id"
+    ]
+  },
+  {
+    "id": "q4",
+    "question": "Which API communicates with Google Play?",
+    "relevant_chunk_ids": [
+      "google-play-chunk-1-real-id"
+    ]
+  },
+  {
+    "id": "q5",
+    "question": "What does offerToken identify?",
+    "relevant_chunk_ids": [
+      "google-play-chunk-4-real-id"
+    ]
+  },
+  {
+    "id": "q6",
+    "question": "Why should purchases be acknowledged?",
+    "relevant_chunk_ids": [
+      "google-play-chunk-5-real-id"
+    ]
+  },
+  {
+    "id": "q7",
+    "question": "What information is available in ProductDetails?",
+    "relevant_chunk_ids": [
+      "google-play-chunk-2-real-id"
+    ]
+  },
+  {
+    "id": "q8",
+    "question": "Where can subscription offer information be found?",
+    "relevant_chunk_ids": [
+      "google-play-chunk-3-real-id"
+    ]
+  }
+]

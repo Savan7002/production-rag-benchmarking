@@ -1,0 +1,13 @@
+Google Play Billing allows Android applications to sell digital products and subscriptions.
+
+The BillingClient is used to communicate with Google Play.
+
+ProductDetails contains information about products available for purchase.
+
+SubscriptionOfferDetails contains subscription offer information including pricing phases and offer tokens.
+
+An offerToken identifies a specific subscription offer that should be passed when launching the billing flow.
+
+Purchases should be acknowledged after successful verification to avoid automatic refunds.
+
+Applications should restore and verify existing purchases when appropriate.

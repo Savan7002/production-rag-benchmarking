@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# IDE / Editor
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checker / linter caches
+.mypy_cache/
+.ruff_cache/
+
+# Hugging Face / model caches
+.cache/
+huggingface/
+transformers_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Local database / temporary files
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated / temporary data
+data/processed/
+tmp/
+temp/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Alembic Python cache
+alembic/__pycache__/
+alembic/versions/__pycache__/
+
+# OS / misc
+Thumbs.db

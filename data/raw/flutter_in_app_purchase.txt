@@ -1,0 +1,5 @@
+Flutter provides in-app purchase support through the in_app_purchase plugin.
+
+The plugin allows applications to sell consumable products, non-consumable products, and subscriptions.
+
+Applications should verify purchases and correctly handle restored purchases before granting entitlements.

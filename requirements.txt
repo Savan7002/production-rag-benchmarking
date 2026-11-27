@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+sentence-transformers
+sqlalchemy[asyncio]
+asyncpg
+alembic
+pgvector
+psycopg[binary]
