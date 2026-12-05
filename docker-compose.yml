@@ -15,11 +15,28 @@ services:
       - postgres_data:/var/lib/postgresql/data
 
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U postgres -d production_rag"]
+      test: [ "CMD-SHELL", "pg_isready -U postgres -d production_rag" ]
       interval: 5s
       timeout: 5s
       retries: 5
 
+  api:
+    build: .
+    container_name: production-rag-api
+
+    depends_on:
+      db:
+        condition: service_healthy
+
+    ports:
+      - "8000:8000"
+
+    environment:
+      DATABASE_URL: postgresql+asyncpg://postgres:postgres@db:5432/production_rag
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
 
 volumes:
   postgres_data:

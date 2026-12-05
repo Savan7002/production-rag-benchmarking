@@ -3,56 +3,57 @@
     "id": "q1",
     "question": "How should restored purchases be handled?",
     "relevant_chunk_ids": [
-      "flutter-chunk-2-real-id"
+      "45ffc5aebcd61c0e040364c3f5276ce11ccb9bf231a40693bc41b92abd215a54",
+      "c86c8e754ae8292960049ca78fcfcd0fe54bfb7afaf1ddb98ca768f32ed90bf0"
     ]
   },
   {
     "id": "q2",
     "question": "What kinds of products can the Flutter plugin sell?",
     "relevant_chunk_ids": [
-      "flutter-chunk-1-real-id"
+      "795933404b2cc59723697dd9a9a221b376816c219aa7e261b80c66f2a47e9abb"
     ]
   },
   {
     "id": "q3",
     "question": "Which Flutter plugin provides in-app purchase support?",
     "relevant_chunk_ids": [
-      "flutter-chunk-0-real-id"
+      "fbe8d2d030941ddefe82cfd36d9763768770abaf363aaf182742b7cb1c2fb90e"
     ]
   },
   {
     "id": "q4",
     "question": "Which API communicates with Google Play?",
     "relevant_chunk_ids": [
-      "google-play-chunk-1-real-id"
+      "583d16cb9dcbe546456d194bf6ac1adfc982f0ecb876f06afc0b2361c5a43db5"
     ]
   },
   {
     "id": "q5",
     "question": "What does offerToken identify?",
     "relevant_chunk_ids": [
-      "google-play-chunk-4-real-id"
+      "9d74683cf68f8d48f00db0668948ae969273012c2b1571af0b1ce7e28e2023ca"
     ]
   },
   {
     "id": "q6",
     "question": "Why should purchases be acknowledged?",
     "relevant_chunk_ids": [
-      "google-play-chunk-5-real-id"
+      "669d89d838f3e9fe13dac89e93f78eabc8c8bb6ccd2c9a34b5980f46ee73908c"
     ]
   },
   {
     "id": "q7",
     "question": "What information is available in ProductDetails?",
     "relevant_chunk_ids": [
-      "google-play-chunk-2-real-id"
+      "44ac625adce710dffe2f41fb1686b74a85fb0aeec4d0c58039555704579c7fb0"
     ]
   },
   {
     "id": "q8",
     "question": "Where can subscription offer information be found?",
     "relevant_chunk_ids": [
-      "google-play-chunk-3-real-id"
+      "b90f3e3a8b2054378ee9dc8c1299ab57d6bc9c44c9a176ee62b5c23354f3d80c"
     ]
   }
 ]

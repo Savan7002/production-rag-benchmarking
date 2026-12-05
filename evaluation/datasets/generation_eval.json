@@ -1,0 +1,67 @@
+[
+  {
+    "id": "g1",
+    "question": "What products can the Flutter plugin sell?",
+    "expected_answer": "The Flutter plugin can sell consumable products, non-consumable products, and subscriptions.",
+    "required_facts": [
+      "consumable products",
+      "non-consumable products",
+      "subscriptions"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "g2",
+    "question": "How should restored purchases be handled?",
+    "expected_answer": "Applications should verify restored purchases before granting entitlements.",
+    "required_facts": [
+      "verify",
+      "restored purchases",
+      "before granting entitlements"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "g3",
+    "question": "What is BillingClient used for?",
+    "expected_answer": "BillingClient is used to communicate with Google Play.",
+    "required_facts": [
+      "communicate with Google Play"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "g4",
+    "question": "What does an offerToken identify?",
+    "expected_answer": "An offerToken identifies a specific subscription offer that should be passed when launching the billing flow.",
+    "required_facts": [
+      "specific subscription offer",
+      "launching the billing flow"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "g5",
+    "question": "Why should purchases be acknowledged?",
+    "expected_answer": "Purchases should be acknowledged after successful verification to avoid automatic refunds.",
+    "required_facts": [
+      "successful verification",
+      "avoid automatic refunds"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "g6",
+    "question": "Who is the president of France?",
+    "expected_answer": null,
+    "required_facts": [],
+    "should_abstain": true
+  },
+  {
+    "id": "g7",
+    "question": "What is the capital of Japan?",
+    "expected_answer": null,
+    "required_facts": [],
+    "should_abstain": true
+  }
+]

@@ -1,0 +1,28 @@
+{
+ "dense": {
+  "recall_at_1": 0.8125,
+  "recall_at_3": 1.0,
+  "precision_at_1": 0.875,
+  "precision_at_3": 0.375,
+  "mrr": 0.9375,
+  "avg_latency_ms": 7.446895750035765
+ },
+ "hybrid": {
+  "recall_at_1": 0.8125,
+  "recall_at_3": 1.0,
+  "precision_at_1": 0.875,
+  "precision_at_3": 0.375,
+  "mrr": 0.9375,
+  "avg_latency_ms": 3.063916625251295
+ },
+ "hybrid_reranker": {
+  "recall_at_1": 0.9375,
+  "recall_at_3": 1.0,
+  "precision_at_1": 1.0,
+  "precision_at_3": 0.375,
+  "mrr": 1.0,
+  "avg_retrieval_latency_ms": 4.082291750819422,
+  "avg_reranker_latency_ms": 12.082671874850348,
+  "avg_total_latency_ms": 16.16496362566977
+ }
+}

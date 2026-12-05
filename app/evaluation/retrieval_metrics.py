@@ -1,4 +1,4 @@
-def recall_at_k(relevant_ids: list[int], retrieved_ids: list[int], k: int) -> float:
+def recall_at_k(relevant_ids: list[str], retrieved_ids: list[str], k: int) -> float:
     if not relevant_ids:
         raise 0.0
 
@@ -12,17 +12,18 @@ def recall_at_k(relevant_ids: list[int], retrieved_ids: list[int], k: int) -> fl
     return len(relevant_found) / len(relevant_set)
 
 
-def reciprocal_rank(relevant_ids: list[int], retrieved_ids: list[int]) -> float:
+def reciprocal_rank(relevant_ids: list[str], retrieved_ids: list[str]) -> float:
     relevant_set = set(relevant_ids)
 
     for rank, retrieved_id in enumerate(retrieved_ids, start=1):
         if retrieved_id in relevant_set:
-            return rank / rank
+            return 1.0 / rank
     return 0.0
 
+
 def precision_at_k(
-        relevant_ids: list[int],
-        retrieved_ids: list[int],
+        relevant_ids: list[str],
+        retrieved_ids: list[str],
         k: int,
 ) -> float:
     if k <= 0:

@@ -1,5 +1,6 @@
 from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
+from sqlalchemy.orm import selectinload
 
 from app.db.models import ChunkDB
 
@@ -15,7 +16,7 @@ class KeywordRetriever:
 
         rank = func.ts_rank(search_vector, search_query)
 
-        statement = (select(ChunkDB, rank.label("rank")).where(search_vector.op("@@")(search_query)).order_by(rank.desc()).limit(top_k))
+        statement = (select(ChunkDB, rank.label("rank")).options(selectinload(ChunkDB.document)).where(search_vector.op("@@")(search_query)).order_by(rank.desc()).limit(top_k))
 
         result = await self.session.execute(statement)
 
